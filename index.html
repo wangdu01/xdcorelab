@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0c0d0e">
-<meta name="description" content="深圳市南山区芯动电子科技工作室，提供单片机设计定制、PCB 设计与电子设计竞赛培训。按 STM32、ESP32、51 单片机和物联网平台查找项目，浏览 OpenMV、K210、K230 与 TI 训练内容。">
-<title>芯动电子科技工作室 | 单片机设计定制与电赛培训</title>
+<meta name="description" content="深圳市南山区芯动电子科技工作室承接 STM32 单片机、物联网、嵌入式 Linux、Jetson、Qt 上位机、激光雷达导航与 AI 模型部署，提供电赛培训。查看定制报价、工期与交付内容。">
+<title>芯动电子科技工作室 | 嵌入式与 AI 项目定制 · 电赛培训</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggODAiPgo8cGF0aCBmaWxsPSIjZmY2MDI2IiBkPSJNMSA4SDIzTDM5IDI5IDU1IDhINzdMNTAgNDIgNzMgNzJINTFMMzggNTUgMjQgNzJIMUwyNyA0MVoiLz4KPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTgyIDggMTA1IDM5IDgxIDcySDc4TDY5IDYwIDg1IDM5IDcyIDIxWiIvPgo8L3N2Zz4NCg==">
 <style>:root{--ink:#111316;--fire:#ff6229;--muted:#5c6168;--line:#d8d9da;--bar:76px;--paper:#f7f7f5}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
@@ -67,6 +67,114 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 #topics .textlink{font-size:13px;color:#9c340c;text-align:left;line-height:1.6;white-space:normal}
 #topics .textlink svg{flex-shrink:0}
 @media(max-width:740px){#topics{grid-template-columns:1fr;gap:8px}#topics details{padding:0 14px}#topics summary{font-size:15px;padding:15px 0}}
+
+/* Custom engineering */
+#services{background:white}
+#services .heading{margin-bottom:12px}
+.serviceIntro{font-size:16px;max-width:68em;margin-bottom:34px}
+.serviceIntro b{color:#1b1c1c}
+.directions{display:grid;grid-template-columns:minmax(278px,30%) 1fr;gap:clamp(24px,4vw,66px);align-items:stretch}
+#choices{display:grid;grid-template-rows:repeat(5,1fr);border-top:2px solid var(--ink)}
+#choices button{display:flex;align-items:center;gap:clamp(10px,1.2vw,20px);border-bottom:1px solid var(--line);text-align:left;padding:20px 16px}
+#choices span{font:14px Consolas,monospace;color:#a23910}
+#choices strong{font-size:clamp(15px,1.17vw,19px)}
+#choices .icon{margin-left:auto;transform:none;flex-shrink:0}
+#choices button:hover{background:#f7f6f3}
+#choices button[aria-pressed=true]{background:#141619;color:white;box-shadow:inset 4px 0 var(--fire)}
+#choices [aria-pressed=true] span,#choices [aria-pressed=true] svg{color:#ff8249}
+.scope{background:#f6f6f4;padding:clamp(22px,2.7vw,46px);display:flex;flex-direction:column;justify-content:space-between}
+#scopeBody{display:grid;grid-template-columns:1fr 36%;gap:16px 18px;align-items:center}
+.scopeHead .no{color:#ae3c0b;font-size:12px;font-weight:bold;letter-spacing:1.25px;white-space:pre}
+.scopeHead h3,#pricing h3{font-size:clamp(24px,2vw,34px);line-height:1.35}
+.scopeHead h3{margin:9px 0 12px}
+.scopeHead p,#scopeBody li{font-size:15px}
+.diagram{background:radial-gradient(#d9dcdb 0.8px,transparent 1px) 0 0/10px 10px}
+.diagram .drawing{width:100%;display:block;height:auto;margin:0}
+#scopeBody ul{grid-column:1/-1;list-style:none;border-top:1px solid #dcdddb;margin:4px 0 0;padding:14px 0 0}
+#scopeBody li{position:relative;padding-left:20px;line-height:1.85}
+#scopeBody li:before{content:"";position:absolute;left:0;top:.9em;width:9px;height:2px;background:var(--fire)}
+#scopeBody .terms{grid-column:1/-1;line-height:1.6;color:#963708}
+.scopeActions{display:flex;gap:26px;margin-top:24px;align-items:center}
+.scopeActions button{font-size:14px}
+.scopeActions .primary{padding:12px 17px;gap:20px}
+#pricing{scroll-margin-top:16px;margin-top:clamp(36px,4vw,60px);background:#121417;color:white;padding:clamp(24px,3vw,46px)}
+#pricing .row{flex-wrap:wrap;gap:8px}
+#pricing .row span{font-size:15px;color:#c8cbcf}
+#pricing .row b{color:#ff8a58}
+.rates{display:grid;grid-template-columns:1fr 1fr 1.12fr;border-block:1px solid #ffffff30;margin:24px 0 16px}
+.rates button{position:relative;padding:24px clamp(16px,1.9vw,32px);text-align:left;display:flex;flex-direction:column;gap:8px}
+.rates button+button{border-left:1px solid #ffffff30}
+.rates button:hover,.rates button:focus-visible{background:#ffffff0b}
+.rates button:hover strong{color:#ff9767}
+.rates span{font-size:15px;padding-right:22px}
+.rates strong{font-size:clamp(26px,2.3vw,38px);line-height:1.35;letter-spacing:-.025em}
+.rates small,#pricing p{font-size:13px;color:#b5b9be}
+.rates .icon{position:absolute;top:26px;right:16px;color:var(--fire)}
+#terms{margin-top:20px;counter-reset:items}
+#terms summary{font-size:17px;padding:17px 0}
+#terms summary:after{color:#b03906}
+#terms p{max-width:780px}
+#prepare{margin:0 0 20px 34px}
+#awards{margin-bottom:18px}
+#panel .example{margin:-10px 0 14px}
+#panel .example summary{font-size:14px;color:#a63c0b;padding:6px 0}
+#panel .example summary:before{display:none}
+#panel .example p{margin:8px 0 14px!important;font-size:14px}
+#panel .brief{height:165px;margin-bottom:0}
+.empty button{margin-top:8px}
+@media(max-width:1030px){
+.directions{grid-template-columns:250px 1fr;gap:18px}
+#scopeBody{grid-template-columns:1fr 28%;column-gap:10px}
+#choices button{padding:16px 12px}
+.rates button{padding:18px 12px}
+.rates .icon{top:19px;right:9px}
+}
+@media(max-width:850px){
+.directions{grid-template-columns:1fr;gap:0}
+#choices{display:flex;flex-wrap:wrap;border-top:0;gap:6px;margin:0 0 16px}
+#choices button{border:1px solid var(--line);padding:10px 12px;gap:7px}
+#choices button[aria-pressed=true]{box-shadow:none;border-color:#141619}
+#choices .icon{display:none}
+#choices strong{font-size:14px}
+#scopeBody{grid-template-columns:1fr 32%}
+}
+@media(max-width:690px){
+#home .links{gap:18px}
+#home .primary{gap:9px;padding:12px 14px}
+#home #more{gap:4px;font-size:13px}
+#home #sub{font-size:clamp(12px,3.55vw,15px)}
+#home #sub br{display:initial}
+.serviceIntro{margin:10px 0 20px;font-size:14px}
+#choices{display:grid;grid-template-columns:1fr 1.1fr;grid-template-rows:auto;margin-bottom:10px}
+#choices button{justify-content:center;padding:11px 2px}
+#choices button:last-child{grid-column:1/-1}
+#choices strong{font-size:clamp(12px,3.4vw,15px);font-weight:550}
+#choices span{display:none}
+.scope{padding:20px 16px}
+#scopeBody{display:block;position:relative}
+#scopeBody .diagram{position:absolute;right:0;top:-3px;width:31%;max-width:112px}
+.scopeHead h3{font-size:clamp(18px,5vw,24px);margin:14px 0 18px;max-width:69%}
+.scopeHead .no{font-size:10px;letter-spacing:.65px}
+.scopeHead p,#scopeBody li{font-size:14px}
+#scopeBody ul{margin:12px 0}
+#scopeBody li{margin-bottom:6px;padding-left:16px}
+#scopeBody .terms{font-size:12px}
+.scopeActions{gap:14px;justify-content:space-between;margin-top:18px}
+.scopeActions button{font-size:13px;gap:4px}
+.scopeActions .primary{padding:10px 12px;gap:6px}
+.scopeActions .icon{width:15px}
+#pricing{margin-top:24px;padding:22px 18px}
+#pricing .row span,.rates span{font-size:14px}
+.rates{grid-template-columns:1fr;margin:16px 0 12px}
+.rates .icon{right:0}
+.rates button{padding:16px 0;gap:4px}
+.rates button+button{border:0;border-top:1px solid #ffffff30}
+#terms summary{font-size:15px;gap:10px}
+#terms p{font-size:14px;margin:0 8px 16px 26px!important}
+#prepare{margin-left:26px}
+#panel .brief{font-size:16px;height:186px}
+}
+@media(max-width:360px){.scopeActions{gap:6px}.scopeActions button{font-size:12px}.scopeActions .primary{padding:10px}.scopeActions .textlink svg{display:none}#home .links{gap:12px}#home .primary{padding:11px;font-size:13px}}
 </style>
 
 </head>
@@ -77,7 +185,7 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 </defs></svg>
 <header><div class="frame row top">
 <a class="brand" href="#home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggODAiPgo8cGF0aCBmaWxsPSIjZmY2MDI2IiBkPSJNMSA4SDIzTDM5IDI5IDU1IDhINzdMNTAgNDIgNzMgNzJINTFMMzggNTUgMjQgNzJIMUwyNyA0MVoiLz4KPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTgyIDggMTA1IDM5IDgxIDcySDc4TDY5IDYwIDg1IDM5IDcyIDIxWiIvPgo8L3N2Zz4NCg==" alt=""><span>芯动电子<small>XD CORE LAB</small></span></a>
-<nav id="nav"><a href="#home" class="active">首页</a><a href="#services">工程服务</a><a href="#projects">项目库</a><a href="#training">竞赛培训</a><a href="#about">关于芯动</a></nav>
+<nav id="nav"><a href="#home" class="active">首页</a><a href="#services">项目定制</a><a href="#projects">项目库</a><a href="#training">竞赛培训</a><a href="#about">关于芯动</a></nav>
 <button class="contact" data-topic="合作咨询">联系工作室 <svg class="icon ne"><use href="#arr"/></svg></button>
 <button id="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
 </div></header>
@@ -89,18 +197,38 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 <div class="frame hero">
 <div id="lead" aria-live="polite">
 <div class="eyebrow"><i></i><span id="kicker">XD CORE LAB　/　深圳 · 南山</span></div>
-<h1><span id="first">嵌入式开发</span><br><span id="second">与硬件定制</span><u></u></h1>
-<p id="sub">单片机设计定制与电子设计竞赛培训<br>从第一块开发板，到整机联调与赛题实战。</p>
-<div class="links"><button class="primary" id="action" data-topic="项目定制">咨询项目 <svg class="icon ne"><use href="#arr"/></svg></button><a href="#projects" id="more">浏览项目库 <svg class="icon down"><use href="#arr"/></svg></a></div>
+<h1><span id="first">嵌入式与 AI</span><br><span id="second">项目定制</span><u></u></h1>
+<p id="sub">STM32 与物联网、Qt 上位机、Linux 与 Jetson<br>激光雷达导航、模型部署与电赛培训</p>
+<div class="links"><button class="primary" id="action" data-topic="项目定制">免费评估需求 <svg class="icon ne"><use href="#arr"/></svg></button><a href="#services" id="more">查看服务与报价 <svg class="icon down"><use href="#arr"/></svg></a></div>
 </div>
 <div id="lens" hidden aria-hidden="true"></div><div class="row controls">
 <div class="slides"><button aria-label="上一张" id="prev"><svg class="icon back"><use href="#arr"/></svg></button><button aria-label="下一张" id="next"><svg class="icon"><use href="#arr"/></svg></button><span id="current">01</span><div id="ticks"><button aria-label="硬件定制" aria-pressed="true"></button><button aria-label="调试与验证" aria-pressed="false"></button><button aria-label="竞赛训练" aria-pressed="false"></button></div><span>03</span></div>
 <div class="plate"><span id="fig">FIG. 01　/　MICROCONTROLLER</span><button id="zoom" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M6 10h8M10 6v8"/></svg><span>微距观察</span></button></div>
 </div></div></section>
 <section id="services" class="paper"><div class="frame section">
-<div class="eyebrow"><i></i>ENGINEERING SERVICES</div>
-<div class="row heading"><h2>工程服务</h2><button class="textlink" id="process">了解合作流程 <svg class="icon ne"><use href="#arr"/></svg></button></div>
-<div id="servicesGrid"></div>
+<div class="eyebrow"><i></i>CUSTOM DEVELOPMENT</div>
+<div class="row heading"><h2>项目定制</h2><a href="#pricing" class="textlink">报价与交付 <svg class="icon down"><use href="#arr"/></svg></a></div>
+<p class="serviceIntro">由工作室负责人直接沟通和开发，累计完成 <b>100+</b> 个软硬件项目。可委托整机开发，也可单独咨询选型、算法或联调问题。</p>
+<div class="directions">
+<div id="choices" role="group" aria-label="定制方向"></div>
+<div class="scope"><div id="scopeBody" aria-live="polite"></div>
+<div class="scopeActions"><button class="primary" id="askScope">咨询这个方向 <svg class="icon ne"><use href="#arr"/></svg></button><button class="textlink" id="allBoards">查看支持平台 <svg class="icon ne"><use href="#arr"/></svg></button></div>
+</div></div>
+<div id="pricing">
+<div class="row"><h3>报价与工期</h3><span>基础项目通常 <b>3–5 天</b>，可咨询加急</span></div>
+<div class="rates">
+<button data-rate="sim"><span>Proteus 仿真</span><strong>¥200–400</strong><small>电路搭建、程序调试与仿真验证</small></button>
+<button data-rate="board"><span>单片机实物定制</span><strong>¥300 起</strong><small>基础项目参考 ¥300–800，按功能与硬件核价</small></button>
+<button data-rate="advanced"><span>上位机、Linux、导航与 AI</span><strong>按需求报价</strong><small>结合平台、接口、算法指标和测试条件评估工期</small></button>
+</div>
+<p>以上为参考价。开发前会与你确认功能清单、硬件费用、交付日期和验收方式。</p>
+</div>
+<div id="terms">
+<details><summary>如何开始合作？</summary><p>微信发来硬件平台、核心功能和截止时间。已有的草图、协议或运行视频也可以一起发。工作室免费评估可行性和选型，确认报价与排期后分阶段演示，最后按清单验收。</p><button id="prepare" class="textlink">填写项目需求 <svg class="icon ne"><use href="#arr"/></svg></button></details>
+<details><summary>能拿到哪些工程资料？</summary><p>按需求独立设计，交付带中文注释的完整工程源码。涉及硬件设计的项目提供原理图和可打板的 PCB 文件。配套讲解视频涵盖环境配置、功能演示、核心逻辑和使用方法。具体资料按项目清单确认。</p></details>
+<details><summary>收到项目后，遇到问题怎么办？</summary><p>提供远程调试和技术答疑，协助你在约定的软硬件环境中跑通已交付功能。遇到问题时，可把板卡型号、报错截图和复现步骤一起发来。也可以单独预约技术指导。</p></details>
+<details><summary>推荐朋友下单有什么奖励？</summary><p>推荐同学或朋友成功下单，推荐人可获得订单金额 5% 的返现。多次推荐可累计，金额不设上限。</p></details>
+</div>
 </div></section>
 <section id="projects" class="paper"><div class="section frame">
 <div class="eyebrow"><i></i>PROJECT LIBRARY</div>
@@ -141,7 +269,8 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 </main>
 <footer id="about"><div class="frame section">
 <div class="row about"><img class="seal" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjEwODAiIHZpZXdCb3g9IjAgMCAxMDgwIDEwODAiPjxkZWZzPjxwYXRoIGlkPSJ0b3AiIGQ9Ik0xNzQgNTQwYTM2NiAzNjYgMCAwIDEgNzMyIDAiLz48cGF0aCBpZD0iYm90dG9tIiBkPSJNMTIyIDU0MGE0MTggNDE4IDAgMCAwIDgzNiAwIi8+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjEwODAiIGZpbGw9IiMxMDExMTQiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgwIDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDYgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg5IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTIgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxOCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDIxIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjQgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyNyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgzMCA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDMzIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMzYgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzOSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDQyIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDQ1IDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoNDggNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg1MSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDU0IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoNTcgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoNjAgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg2MyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDY2IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoNjkgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg3MiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSg3NSA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDc4IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoODEgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg4NCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDg3IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDkwIDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoOTMgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSg5NiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDk5IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTAyIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDEwNSA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDEwOCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDExMSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDExNCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDExNyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgxMjAgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxMjMgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxMjYgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxMjkgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxMzIgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTM1IDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTM4IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTQxIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTQ0IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTQ3IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDE1MCA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDE1MyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDE1NiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDE1OSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDE2MiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgxNjUgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxNjggNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxNzEgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxNzQgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgxNzcgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTgwIDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTgzIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTg2IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTg5IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMTkyIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDE5NSA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDE5OCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDIwMSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDIwNCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDIwNyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgyMTAgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyMTMgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyMTYgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyMTkgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyMjIgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMjI1IDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjI4IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjMxIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjM0IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjM3IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDI0MCA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI0MyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI0NiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI0OSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI1MiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgyNTUgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyNTggNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyNjEgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyNjQgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgyNjcgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMjcwIDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjczIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjc2IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjc5IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMjgyIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDI4NSA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI4OCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI5MSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI5NCA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDI5NyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgzMDAgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzMDMgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzMDYgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzMDkgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzMTIgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3YyMCIgdHJhbnNmb3JtPSJyb3RhdGUoMzE1IDU0MCA1NDApIiBzdHJva2U9IiNlZWVlZWMiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMzE4IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMzIxIDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMzI0IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2OSIgdHJhbnNmb3JtPSJyb3RhdGUoMzI3IDU0MCA1NDApIiBzdHJva2U9IiM5MTkxOTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01NDAgNzd2MjAiIHRyYW5zZm9ybT0icm90YXRlKDMzMCA1NDAgNTQwKSIgc3Ryb2tlPSIjZWVlZWVjIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDMzMyA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDMzNiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDMzOSA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djkiIHRyYW5zZm9ybT0icm90YXRlKDM0MiA1NDAgNTQwKSIgc3Ryb2tlPSIjOTE5MTkxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTQwIDc3djIwIiB0cmFuc2Zvcm09InJvdGF0ZSgzNDUgNTQwIDU0MCkiIHN0cm9rZT0iI2VlZWVlYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzNDggNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzNTEgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzNTQgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0MCA3N3Y5IiB0cmFuc2Zvcm09InJvdGF0ZSgzNTcgNTQwIDU0MCkiIHN0cm9rZT0iIzkxOTE5MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgc3Ryb2tlPSIjZDlkOWQ0IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQiPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjU0MCIgcj0iNDgyIi8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iNTQwIiByPSIzMzUiLz48L2c+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC02MyA1NDAgNTQwKSI+WDwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjE3OCIgZmlsbD0iI2Y0ZjRmMSIgZm9udC1zaXplPSI4MyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTUwLjQgNTQwIDU0MCkiPkQ8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC0zNy44IDU0MCA1NDApIj4gPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iMTc4IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjgzIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtMjUuMiA1NDAgNTQwKSI+QzwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjE3OCIgZmlsbD0iI2Y0ZjRmMSIgZm9udC1zaXplPSI4MyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEyLjYgNTQwIDU0MCkiPk88L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDAgNTQwIDU0MCkiPlI8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDEyLjYgNTQwIDU0MCkiPkU8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDI1LjIgNTQwIDU0MCkiPiA8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDM3LjggNTQwIDU0MCkiPkw8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDUwLjQgNTQwIDU0MCkiPkE8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSIxNzgiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iODMiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDYzIDU0MCA1NDApIj5CPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg3MC41IDU0MCA1NDApIj5TPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg2MS4xIDU0MCA1NDApIj5IPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg1MS43IDU0MCA1NDApIj5FPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSg0Mi4zMDAwMDAwMDAwMDAwMDQgNTQwIDU0MCkiPk48L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5NTUiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iNTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDMyLjkgNTQwIDU0MCkiPlo8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5NTUiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iNTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDIzLjUgNTQwIDU0MCkiPkg8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5NTUiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iNTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKDE0LjEwMDAwMDAwMDAwMDAwMSA1NDAgNTQwKSI+RTwvdGV4dD48dGV4dCB4PSI1NDAiIHk9Ijk1NSIgZmlsbD0iI2Y0ZjRmMSIgZm9udC1zaXplPSI1NyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoNC43IDU0MCA1NDApIj5OPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtNC43IDU0MCA1NDApIj4gPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTQuMTAwMDAwMDAwMDAwMDAxIDU0MCA1NDApIj7CtzwvdGV4dD48dGV4dCB4PSI1NDAiIHk9Ijk1NSIgZmlsbD0iI2Y0ZjRmMSIgZm9udC1zaXplPSI1NyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTIzLjUgNTQwIDU0MCkiPiA8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5NTUiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iNTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC0zMi45IDU0MCA1NDApIj5DPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtNDIuMzAwMDAwMDAwMDAwMDA0IDU0MCA1NDApIj5IPC90ZXh0Pjx0ZXh0IHg9IjU0MCIgeT0iOTU1IiBmaWxsPSIjZjRmNGYxIiBmb250LXNpemU9IjU3IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtNTEuNyA1NDAgNTQwKSI+STwvdGV4dD48dGV4dCB4PSI1NDAiIHk9Ijk1NSIgZmlsbD0iI2Y0ZjRmMSIgZm9udC1zaXplPSI1NyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTYxLjEgNTQwIDU0MCkiPk48L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI5NTUiIGZpbGw9IiNmNGY0ZjEiIGZvbnQtc2l6ZT0iNTciIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC03MC41IDU0MCA1NDApIj5BPC90ZXh0PjxnIGZpbGw9IiNmZjYwMjkiPjxjaXJjbGUgY3g9IjE0NyIgY3k9IjU0MCIgcj0iMTIiLz48Y2lyY2xlIGN4PSI5MzMiIGN5PSI1NDAiIHI9IjEyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3MiAzMzgpIHNjYWxlKDUuMDUpIj4KPHBhdGggZmlsbD0iI2ZmNjAyNiIgZD0iTTEgOEgyM0wzOSAyOSA1NSA4SDc3TDUwIDQyIDczIDcySDUxTDM4IDU1IDI0IDcySDFMMjcgNDFaIi8+CjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik04MiA4IDEwNSAzOSA4MSA3Mkg3OEw2OSA2MCA4NSAzOSA3MiAyMVoiLz48L2c+PC9zdmc+" alt="XD CORE LAB"><div><div class="eyebrow"><i></i>ABOUT THE STUDIO</div>
-<h2>芯动电子科技工作室</h2><p>坐落于深圳南山，专注电子原型开发和竞赛培训。<br>带着一张草图、一个调试问题，或一份备赛计划来聊。</p></div>
+<h2>芯动电子科技工作室</h2><p>深圳南山 · 研究生本人承接，全程直接对接，不转包。<br>从软硬件开发到电赛指导，支持整机定制与专项技术咨询。</p>
+<button class="textlink" id="awards">查看竞赛与指导经历 <svg class="icon ne"><use href="#arr"/></svg></button></div>
 <div class="reach"><span>业务微信</span><strong id="wx"></strong><button class="textlink" data-topic="合作咨询">联系工作室 <svg class="icon ne"><use href="#arr"/></svg></button></div></div>
 <div class="row base"><span>© 2026 深圳市南山区芯动电子科技工作室（个体工商户）</span><a href="#home">返回顶部 <svg class="icon up"><use href="#arr"/></svg></a></div></div></footer>
 <dialog id="box" aria-labelledby="boxTitle"><button aria-label="关闭" id="close"><svg class="icon"><use href="#plus"/></svg></button><div id="panel"></div></dialog>
@@ -3388,8 +3517,8 @@ const studio = {
 </script><script>const $=id=>document.getElementById(id)
 const arrow='<svg class="icon ne" aria-hidden="true"><use href="#arr"/></svg>'
 const slides=[
- ['嵌入式开发','与硬件定制','XD CORE LAB　/　深圳 · 南山','单片机设计定制与电子设计竞赛培训','从第一块开发板，到整机联调与赛题实战。','咨询项目','项目定制','浏览项目库','#projects','MICROCONTROLLER'],
- ['数据采集','与系统联调','XD CORE LAB　/　系统验证','从传感器读数到电脑上的实时曲线，','逐段检查信号、通信协议与数据处理。','咨询联调','系统联调','项目库','#projects','SIGNAL ANALYSIS'],
+ ['嵌入式与 AI','项目定制','XD CORE LAB　/　深圳 · 南山','STM32 与物联网、Qt 上位机、Linux 与 Jetson','激光雷达导航、模型部署与电赛培训','免费评估需求','项目定制','查看服务与报价','#services','MICROCONTROLLER'],
+ ['数据采集','与系统联调','XD CORE LAB　/　系统验证','从传感器读数到电脑上的实时曲线，','逐段检查信号、通信协议与数据处理。','咨询联调','系统联调','浏览项目库','#projects','SIGNAL ANALYSIS'],
  ['电子设计','竞赛培训','XD CORE LAB　/　实战训练','从拆解赛题到完成一次限时演示，','在搭建电路、测量信号和分析误差中练习。','咨询培训','竞赛培训','课程目录','#syllabus','BENCH TEST']
 ]
 let pos=0
@@ -3452,24 +3581,22 @@ function show(tag,title){
  box.scrollTop=0
  $('close').focus()
 }
-function info(item,training=false){
- show(item.category||'XD CORE LAB',item.title)
- panel.append(node('p',item.intro),node('p',item.detail))
- const c=node('button',training?'咨询这门课':'微信咨询','primary')
- c.insertAdjacentHTML('beforeend',arrow)
- c.onclick=()=>contact(item.title,training)
- panel.append(c)
-}
-function contact(topic,training=false){
+function contact(topic,training=false,preset={}){
  training=training||topic==='竞赛培训'
  show('WECHAT  /  XD CORE LAB','微信联系工作室')
  const id=node('div','','row id'),wx=node('strong',studio.wechat),copy=node('button','复制微信号')
  id.append(wx,copy)
  const msg=node('textarea'),label=node('label','咨询内容'),submit=node('button','复制咨询内容','primary'),note=node('small','内容仅在此页编辑，请到微信中粘贴发送。')
  note.setAttribute('role','status')
- msg.value=(topic==='合作咨询'?'你好，想和芯动工作室聊聊合作。':'你好，我想了解'+topic+'。')+'\n'+(training?'比赛方向：\n现有基础与人数：\n备赛时间：':'目标和功能：\n已有资料或设备：\n期望完成时间：\n预算范围：')
+ msg.value='你好，我想了解'+topic+'。\n'+(training?'比赛方向：\n现有基础与人数：\n备赛时间：':'硬件平台：'+(preset.platform||'')+'\n核心功能或算法：'+(preset.needs||'')+'\n截止时间：\n预算范围（选填）：')
  label.append(msg)
- panel.append(id,node('p','在微信中搜索上方微信号，添加好友后发送需求。'),label,submit,note)
+ panel.append(id,node('p',preset.hint||(training?'请说明现有基础、参赛方向和可用时间。':'填写平台、核心功能和截止时间，发送到微信，免费评估选型与报价。未选定硬件可填“待推荐”。')),label,submit,note)
+ msg.rows=6;msg.className='brief'
+ if(preset.example){
+ const sample=node('details',null,'example')
+ sample.append(node('summary','查看需求示例'),node('p',preset.example))
+ label.before(sample)
+ }
  async function save(el){
  try{
  await navigator.clipboard.writeText(el===wx?wx.textContent:msg.value)
@@ -3483,12 +3610,6 @@ function contact(topic,training=false){
  submit.onclick=()=>save(msg)
 }
 document.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>contact(b.dataset.topic))
-$('process').onclick=()=>info({category:'COOPERATION',title:'合作流程',intro:'01　沟通目标与约束\n带上草图或现有设备信息，明确要解决的问题、预算和时间。\n\n02　确认方案与报价\n约定功能范围、测试办法、交付物清单与开发节点。',detail:'03　原型演示与调整\n分阶段验证关键功能，记录测试结果并确认变更。\n\n04　验收与交接\n按照双方约定的清单验收样机、程序和使用资料。'})
-const services=[
- {category:'HARDWARE',title:'电路与 PCB 设计',intro:'按接口、供电与尺寸要求规划原理图和 PCB，配合样板焊接、下载与上电验证。',detail:'建议提供板框尺寸、供电条件、主要接口和使用环境。可按项目约定交付原理图、PCB 文件、物料清单或调试记录。'},
- {category:'FIRMWARE',title:'嵌入式开发',intro:'面向 STM32、51 单片机与 ESP32，开发传感器采集、视觉通信、电机控制程序。',detail:'可以从现有开发板或样机开始。请说明芯片型号、外设和预期动作，便于评估驱动适配和实时性要求。'},
- {category:'SOFTWARE',title:'上位机与系统联调',intro:'通过串口、蓝牙或 MQTT 连接设备，联调上位机、手机看板和云端数据。',detail:'可先提供通信协议或几组样例数据。确认运行平台后，逐步验证连接、收发、数据解析与可视化显示。'}
-]
 function drawing(i){
  const repeat=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join('')
  const path=(d,c='#202328',w=1.1)=>'<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'"/>'
@@ -3498,21 +3619,23 @@ function drawing(i){
  let content=''
  if(i===0){
   content='<g transform="matrix(.93 -.44 .92 .45 22 95)">'+repeat(2,j=>'<g transform="translate('+j*4+' '+j*38+')">'+rect(0,0,152,102,'#fafaf9')+repeat(4,k=>circ(k%2?142:10,k<2?10:92,4))+repeat(16,k=>circ(25+k*6,10,1.4)+circ(25+k*6,92,1.4))+repeat(8,k=>path('M'+(30+k*6)+' 12v14l12 12v25l10 10v15',k%3===0?orange:'#767779',1))+rect(60,29,39,39)+repeat(7,k=>rect(61+k*5,24,2,5)+rect(61+k*5,68,2,5))+repeat(5,k=>rect(115,27+k*9,14,5))+rect(6,34,18,34)+'</g>')+'</g>'+path('M22 95v32 M163 28v32 M256 74v32 M116 141v32','#929493')
- }else if(i===1){
+ }else if(i===3){
+ const rings=[18,36,54,72].map(r=>'<circle cx="144" cy="92" r="'+r+'" stroke="#bbb" stroke-dasharray="2 3"/>').join('')
+ content=rings+path('M26 30H83V62H108 M26 30V153H100 M119 153H272V30H183V64H214 M246 153V104H219 M59 104H92V129', '#34383a',2.4)
+ content+=repeat(48,k=>{const t=k*Math.PI/24,r=43+((7*k)%23);return path('M144 92L'+(144+Math.cos(t)*r)+' '+(92+Math.sin(t)*r),'#e4e4e1',.7)})
+ content+=path('M51 130V79H144V92H199V81H245V55m-6 6 6-6 6 6',orange,2.6)+circ(51,130,4)+rect(134,82,20,20)+circ(144,92,5)
+ }else if(i===4){
+ const columns=[3,6,7,4,2],x=j=>40+j*55,y=(j,k)=>92+(k-(columns[j]-1)/2)*23
+ content=columns.map((num,j)=>j?repeat(num,k=>repeat(columns[j-1],m=>path('M'+x(j-1)+' '+y(j-1,m)+'L'+x(j)+' '+y(j,k),'#ccc',.75))):'').join('')
+ content+=path('M40 115L95 80.5 150 46 205 103.5 260 80.5',orange,2)
+ content+=columns.map((num,j)=>repeat(num,k=>'<circle cx="'+x(j)+'" cy="'+y(j,k)+'" r="5" fill="'+(k===[2,2,1,2,0][j]?orange:'white')+'"/>')).join('')
+ }else if(i===0){
  content='<g transform="translate(85 28)">'+repeat(4,k=>'<g transform="rotate('+k*90+' 65 65)">'+repeat(16,j=>rect(19+j*6,-10,3,20,'#f5f5f4')+path('M'+(20.5+j*6)+' -10v-9',j===7?orange:'#a8a8aa'))+'</g>')+rect(9,9,112,112)+rect(14,14,102,102,'#f7f7f6')+circ(24,24,3)+path('M54 49 37 65 54 81M76 49 93 65 76 81M71 42 59 88',orange,2.3)+'</g>'
  }else{
  content=rect(37,20,226,141)+rect(37,20,226,18,'#f6f6f6')+circ(48,29,2)+circ(56,29,2)+circ(64,29,2)+rect(48,49,156,98)+repeat(9,j=>path('M48 '+(54+j*11)+'h156','#d4d6d8',.7))+repeat(12,j=>path('M'+(55+j*13)+' 49v98','#d4d6d8',.7))+repeat(4,j=>rect(214,49+j*16,38,10,'#f7f7f7'))+circ(233,129,14)+circ(233,129,10)+path('M48 100h156 M125 49v98','#757778')+repeat(2,k=>path('M'+repeat(155,j=>(j+48)+' '+(97+Math.sin(j/10+k*2)*(k?17:33)*Math.cos(j/90))+' '),k?'#3e3f40':orange,1.7))
  }
  return '<svg class="drawing" viewBox="0 0 300 184" aria-hidden="true" fill="none" stroke="#27292c" stroke-width="1.15">'+path('M8 23h12m-6-6v12M280 23h12m-6-6v12M8 160h12m-6-6v12M280 160h12m-6-6v12','#aaa')+content+'</svg>'
 }
-services.forEach((s,i)=>{
- const b=node('button',null,'service')
- b.innerHTML='<span class="no"><span>0'+(i+1)+'</span>　/　'+s.category+'</span>'+arrow+drawing(i)
- b.append(node('strong',s.title),node('span',s.intro,'desc'))
- b.onclick=()=>info(s)
- $('servicesGrid').append(b)
-})
-highlight()
 const lens=$('lens'),zoom=$('zoom'),home=$('home')
 let focusPoint=[.72,.48]
 function paintLens(){
@@ -3547,6 +3670,9 @@ home.addEventListener('pointermove',e=>{
 home.addEventListener('click',e=>{if(!e.target.closest('#zoom')&&!lens.hidden)toggleLens(false)},true)
 addEventListener('resize',paintLens)
 addEventListener('keydown',e=>{if(e.key==='Escape')toggleLens(false)})
+
+
+
 
 </script><script>const {projects,courses}=studio
 const categories=[...new Set(projects.map(p=>p.category))]
@@ -3630,7 +3756,11 @@ function renderProjects(){
  }
  if(!matched.length){
  const empty=node('div',null,'empty')
- empty.append(node('strong','没有符合这些条件的项目'),node('p','可以减少筛选条件，或直接描述你想实现的功能。'),button('查看全部方向',()=>reset()),button('咨询定制',()=>contact('单片机定制 '+$('query').value)))
+ empty.append(node('strong','没有符合这些条件的项目'),node('p','可以减少筛选条件，或直接描述你想实现的功能。'),button('查看全部方向',()=>reset()),button('咨询定制',()=>contact('项目定制',false,{platform:[hard,cloud].filter(Boolean).join(' / '),needs:$('query').value})))
+ if(terms.length)for(const [i,s] of specialties.entries()){
+ const keywords=normalize([s.title,s.code,s.summary,s.platforms,...s.tasks].join(' '))
+ if(terms.every(term=>keywords.includes(term)))empty.append(button('查看服务 · '+s.title,()=>{serviceButtons[i].click();$('services').scrollIntoView()}))
+ }
  a.append(empty)
  }
  const pages=$('pages');pages.replaceChildren()
@@ -3663,7 +3793,7 @@ function projectInfo(i,from=null,selected=projects[i].variants){
  panel.append(node('h4','相关训练'))
  for(const u of related.slice(0,3))panel.append(linkBtn(u.title,()=>unitInfo(u,i)))
  }
- panel.append(actionBtn('咨询类似项目',()=>contact(p.title+'定制')))
+ panel.append(actionBtn('咨询类似项目',()=>contact(p.title+'定制',false,{platform:selected.length===1?selected[0].meta.join(' / '):'',needs:p.title+'，'})))
 }
 const tracks=$('tracks')
 courses.forEach((c,i)=>{
@@ -3718,6 +3848,109 @@ for(const group of unique(studio.reading.map(r=>r.group))){
 }
 renderProjects();renderCourses();highlight()
 
+</script><script>const specialties=[
+ {
+  title:'单片机与物联网',code:'MCU / IoT',key:'mcu',
+  summary:'把传感器、电机和联网模块接到同一套控制系统，支持从 Proteus 仿真到实物联调。',
+  tasks:['传感器采集、电机控制与无线通信','原理图、PCB 设计、样板焊接与上电验证','通过 MQTT、CoAP 上报数据、远程查看状态和下发指令'],
+  platforms:'STM32 · ESP32 · 华为云 · 阿里云 · 机智云 · OneNET',
+  hint:'告诉我主控、传感器型号和预期动作，注明需要仿真还是实物。还没选型也可先发功能草图。',
+  example:'想用 STM32 采集温湿度，在屏幕显示，并通过华为云远程控制风扇。'
+ },
+ {
+  title:'嵌入式 Linux 与 Jetson',code:'LINUX / EDGE',key:'linux',
+  summary:'在树莓派或 NVIDIA Jetson 上搭建运行环境，让摄像头、传感器和控制板协同工作。',
+  tasks:['系统环境搭建、依赖配置与项目移植','编写外设驱动，接入摄像头、串口和网络设备','用多线程处理采集、运算、通信和控制任务'],
+  platforms:'树莓派 4B · Jetson Nano / NX / Orin · C++ · Python',
+  hint:'请提供板卡型号、系统版本、外设接口和程序要完成的任务，已有报错也可以发来。',
+  example:'想在 Jetson Orin 上采集摄像头画面，并通过串口把处理结果发给 STM32。'
+ },
+ {
+  title:'Qt 上位机',code:'QT / DESKTOP',key:'qt',
+  summary:'把设备数据变成实时曲线、状态面板和操作控件，让调试、记录与控制集中到一个界面。',
+  tasks:['按使用流程设计界面，支持 Qt C++ 或 PyQt','接入串口、网口、Wi-Fi 和蓝牙设备','解析通信协议，绘制实时波形并联动云端数据'],
+  platforms:'Qt Creator · C++ · PyQt · 串口 / 网络',
+  hint:'请说明电脑系统、通信方式、界面功能和数据刷新要求。协议文档或一帧示例数据最有帮助。',
+  example:'需要一个 Windows 串口上位机，实时显示四路温度曲线，并能下发报警阈值。'
+ },
+ {
+  title:'激光雷达与自主导航',code:'LiDAR / SLAM',key:'slam',
+  summary:'围绕小车或机器人底盘，完成激光雷达接入、环境建图、路线规划和实车避障联调。',
+  tasks:['读取激光雷达数据，检查安装方向与坐标关系','SLAM 建图与定位，规划起点到终点的路线','结合底盘运动能力，调试跟踪、避障和停车表现'],
+  platforms:'LiDAR · SLAM · Linux · 移动机器人',
+  hint:'请说明雷达型号、底盘接口、场地大小和导航目标。可附场地照片或路线草图。',
+  example:'已有两轮差速底盘和激光雷达，想在室内建图并完成多点巡航和避障。'
+ },
+ {
+  title:'AI 训练与边缘部署',code:'AI / INFERENCE',key:'ai',
+  summary:'根据样本和目标设备选取模型，从训练到板端推理，实测识别效果与运行速度。',
+  tasks:['机器学习与深度学习，支持目标检测、图像识别及数据预测','神经网络模型训练、效果评估、优化与轻量化','在树莓派或 NVIDIA Jetson 实机部署并联调输入输出'],
+  platforms:'Python · C++ · 树莓派 · NVIDIA Jetson',
+  hint:'请说明要识别或预测的对象、现有样本量、运行平台和目标速度。已有模型可附格式与测试结果。',
+  example:'想在 Jetson Nano 上识别传送带上的零件，需要评估现有样本和实时推理速度。'
+ }
+]
+const serviceButtons=specialties.map((s,i)=>{
+ const b=button('',()=>{
+  pickScope(i)
+  history.replaceState(null,'','#service-'+s.key)
+ })
+ b.append(node('span',fmt(i+1)),node('strong',s.title))
+ b.insertAdjacentHTML('beforeend',arrow)
+ b.setAttribute('aria-controls','scopeBody')
+ $('choices').append(b)
+ return b
+})
+function pickScope(i){
+ const s=specialties[i]
+ serviceButtons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ const diagram=node('div',null,'diagram')
+ diagram.innerHTML=drawing(i)
+ const intro=node('div',null,'scopeHead')
+ intro.append(node('span','0'+(i+1)+'   /   '+s.code,'no'),node('h3',s.title),node('p',s.summary))
+ const list=node('ul')
+ for(const task of s.tasks)list.append(node('li',task))
+ $('scopeBody').replaceChildren(intro,diagram,list,node('div',s.platforms,'terms'))
+ $('askScope').onclick=()=>contact(s.title+'定制',false,s)
+}
+pickScope(0)
+function openLinkedService(){
+ const i=specialties.findIndex(s=>location.hash==='#service-'+s.key)
+ if(i===-1)return
+ pickScope(i)
+ requestAnimationFrame(()=>$('services').scrollIntoView({behavior:'instant'}))
+}
+window.addEventListener('hashchange',openLinkedService)
+window.addEventListener('pageshow',openLinkedService)
+$('allBoards').onclick=()=>{
+ show('PLATFORMS','硬件与开发环境')
+ for(const [name,detail] of [
+ ['STM32','F103C8T6、F103RCT6、F103ZET6、F407 等。支持 Keil 标准库开发与 STM32CubeMX / HAL。'],
+ ['51 系列及其他主控','STC89C51 / 52、STC12、STC15、STC8、CH32、MSP430。'],
+ ['无线与开源硬件','ESP32、ESP8266、ESP32-CAM、Arduino Uno / Mega / Nano、树莓派 Pico。'],
+ ['物联网平台','华为云 IoT、阿里云 IoT、机智云、中国移动 OneNET。支持 MQTT 与 CoAP。'],
+ ['嵌入式 Linux 与计算板卡','树莓派 4B、NVIDIA Jetson Nano、NX 与 Orin 系列。'],
+ ['软件与仿真','Qt Creator、C++、PyQt、Python、Proteus。']
+ ])panel.append(node('h4',name),node('p',detail))
+ panel.append(actionBtn('咨询硬件选型',()=>contact('硬件选型')))
+}
+const priceTopics={
+ sim:['Proteus 仿真',{platform:'Proteus / ',hint:'参考价 ¥200–400。请说明主控型号、仿真功能和希望看到的运行现象。'}],
+ board:['单片机实物定制',{hint:'¥300 起。请注明已有的开发板或模块，以及是否需要画板、打样、焊接和整机联调。'}],
+ advanced:['软件与算法定制',{hint:'请注明 Qt、Linux、雷达导航或 AI 部署方向，附上目标设备、接口及验收要求。'}]
+}
+for(const b of document.querySelectorAll('[data-rate]')){
+ b.insertAdjacentHTML('beforeend',arrow)
+ const [title,options]=priceTopics[b.dataset.rate]
+ b.onclick=()=>contact(title,false,options)
+}
+$('prepare').onclick=()=>contact('项目定制')
+$('awards').onclick=()=>{
+ show('XD CORE LAB / EXPERIENCE','竞赛与指导经历')
+ panel.append(node('h4','个人竞赛经历'),node('p','研电赛省级一等奖，起重机竞赛全国二等奖。另有睿抗、电赛和智能车竞赛经历。'),node('h4','团队指导'),node('p','指导学员多次获奖。可围绕赛题拆解、模块训练、整车联调与赛后复盘安排训练。'),actionBtn('咨询电赛培训',()=>contact('竞赛培训')))
+}
+highlight()
 </script>
 </body></html>
+
 
