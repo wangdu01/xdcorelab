@@ -70,6 +70,15 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 
 /* Custom engineering */
 #services{background:white}
+.honors{display:flex;align-items:center;gap:4%;border-block:1px solid #d8d9da;margin:0 0 34px;padding:23px 0}
+.honors h3{display:flex;align-items:center;gap:9px;font-size:17px;white-space:nowrap}
+.honors svg{width:25px;color:#d94a0b}
+#honorList{display:grid;grid-template-columns:repeat(4,1fr);flex:1;margin:0}
+#honorList div{border-left:1px solid var(--line);padding-left:clamp(18px,2.3vw,40px)}
+#honorList dt{font-size:14px;color:#545961}
+#honorList dd{margin:1px 0 0;font-size:clamp(16px,1.4vw,22px);font-weight:700;line-height:1.55}
+@media(max-width:900px){.honors{display:block;padding:18px 0;margin-bottom:24px}#honorList{margin-top:16px}#honorList div:first-child{padding-left:0;border:0}}
+@media(max-width:650px){#honorList{grid-template-columns:1fr 1fr;row-gap:14px}#honorList div:nth-child(odd){padding-left:0;border:0}#honorList dt{font-size:13px}#honorList dd{font-size:15px}.honors h3{font-size:16px}.honors svg{width:21px}}
 #services .heading{margin-bottom:12px}
 .serviceIntro{font-size:16px;max-width:68em;margin-bottom:34px}
 .serviceIntro b{color:#1b1c1c}
@@ -209,6 +218,10 @@ dialog{color:var(--ink);width:min(510px,92vw);border:0;padding:36px;border-radiu
 <div class="eyebrow"><i></i>CUSTOM DEVELOPMENT</div>
 <div class="row heading"><h2>项目定制</h2><a href="#pricing" class="textlink">报价与交付 <svg class="icon down"><use href="#arr"/></svg></a></div>
 <p class="serviceIntro">由工作室负责人直接沟通和开发，累计完成 <b>100+</b> 个软硬件项目。可委托整机开发，也可单独咨询选型、算法或联调问题。</p>
+<section class="honors" aria-labelledby="honorsTitle">
+<h3 id="honorsTitle"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 7 6 7M18 5h4q0 7-6 7M12 14v4m-5 3h10l-2-3H9z"/></svg>个人竞赛荣誉</h3>
+<dl id="honorList"></dl>
+</section>
 <div class="directions">
 <div id="choices" role="group" aria-label="定制方向"></div>
 <div class="scope"><div id="scopeBody" aria-live="polite"></div>
@@ -3945,9 +3958,21 @@ for(const b of document.querySelectorAll('[data-rate]')){
  b.onclick=()=>contact(title,false,options)
 }
 $('prepare').onclick=()=>contact('项目定制')
+const honors=[['电赛','全国二等奖'],['起重机竞赛','全国二等奖'],['睿抗','全国二等奖'],['研电赛','华北赛区一等奖']]
+for(const [contest,award] of honors){
+ const pair=node('div')
+ pair.append(node('dt',contest),node('dd',award))
+ $('honorList').append(pair)
+}
 $('awards').onclick=()=>{
  show('XD CORE LAB / EXPERIENCE','竞赛与指导经历')
- panel.append(node('h4','个人竞赛经历'),node('p','研电赛省级一等奖，起重机竞赛全国二等奖。另有睿抗、电赛和智能车竞赛经历。'),node('h4','团队指导'),node('p','指导学员多次获奖。可围绕赛题拆解、模块训练、整车联调与赛后复盘安排训练。'),actionBtn('咨询电赛培训',()=>contact('竞赛培训')))
+ panel.append(node('h4','个人竞赛荣誉'))
+ for(const [contest,award] of honors){
+  const row=node('div',null,'version')
+  row.append(node('b',contest),node('span',award))
+  panel.append(row)
+ }
+ panel.append(node('h4','团队指导'),node('p','指导学员多次获奖。可围绕赛题拆解、模块训练、整车联调与赛后复盘安排训练。'),actionBtn('咨询电赛培训',()=>contact('竞赛培训')))
 }
 highlight()
 </script>
