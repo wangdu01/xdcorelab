@@ -1,13 +1,148 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>芯动电子科技工作室 | 嵌入式开发 · 硬件定制 · 竞赛培训</title>
+<meta name="description" content="深圳市南山区芯动电子科技工作室，提供电路与 PCB 设计、嵌入式开发、上位机定制和电子设计竞赛培训。">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;color:#112f29;font:16px/1.75 Arial,"Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1200px,89%);margin:auto}.bar,.row,.actions,nav,.brand,#tabs{display:flex;align-items:center;gap:16px}.bar,.row{justify-content:space-between}header{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid #dfebe5}.bar{height:78px}.brand{display:grid;grid-template-columns:42px auto;gap:4px 10px;font-weight:800;font-size:20px;line-height:1.1}.brand img{width:42px;grid-row:span 2}.brand span{font:bold 10px monospace;letter-spacing:2.7px;color:#087557}nav{gap:clamp(16px,2.5vw,44px);font-size:15px}nav a{position:relative}nav a.active,a:hover{color:#00845f}nav a.active:after{content:"";position:absolute;left:0;bottom:-9px;background:#00845f;height:2px;width:100%}button,.outline{font:600 15px/1.4 Arial,"Microsoft YaHei",sans-serif;background:#007958;color:white;border:0;border-radius:8px;padding:16px 24px;cursor:pointer;transition:.2s}.dark{background:#102f29;padding:12px 20px}.outline{color:#193b32;border:1px solid #adc5bb;background:transparent;padding:15px 23px}button:hover,.outline:hover{background:#07513e;color:white}#menu{display:none}
+.hero{background:radial-gradient(ellipse at 78% 55%,#d9f3e5,transparent 53%),#f5faf6;position:relative;border-bottom:1px solid #dfebe5}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#12684e11 1px,transparent 1px),linear-gradient(90deg,#12684e11 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(90deg,transparent 23%,black 75%)}.intro{position:relative;display:grid;grid-template-columns:46% 54%;align-items:center;padding:50px 0}.eyebrow,b,.badge{font:600 12px/1.6 Consolas,monospace;letter-spacing:1.5px;color:#007958}i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#04a36e;box-shadow:0 0 0 5px #dbf3e7;margin:0 10px 0 5px}h1{font-size:clamp(44px,5.2vw,74px);line-height:1.18;letter-spacing:-.045em;margin:22px 0}em{font-style:normal;color:#008862}p{color:#50665e;margin:12px 0 24px;line-height:1.9}.copy p{font-size:clamp(15px,1.2vw,18px);margin-bottom:32px}svg{display:block;width:100%}.pad{padding:66px 0}h2{font-size:36px;line-height:1.35;margin:8px 0 24px;letter-spacing:-1px}#tabs{gap:5px;flex-wrap:wrap}#tabs button{background:none;color:#53655f;font-size:14px;font-weight:400;padding:9px 16px;border-radius:30px}#tabs button[aria-pressed=true],#tabs button:hover{color:#fff;background:#123a30}#gallery,.services{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:10px}.card{text-align:left;padding:0;color:inherit;background:white;align-self:start;font-weight:400}.card:hover{background:white;color:#007958}.image{display:block;position:relative;overflow:hidden;border-radius:14px;background:#cee7dc;aspect-ratio:1.74}.image svg{height:100%;transition:transform .3s}.card:first-child .image svg{transform:scale(1.25)}.image.n1{background:#142e30}.image.n2{background:#f5dfb2}.badge{position:absolute;top:14px;left:14px;background:#ffffffeb;font-size:11px;letter-spacing:1px;border-radius:4px;padding:4px 9px;color:#193c30}.card:hover .image svg{scale:1.05}.title,h3{font-size:22px;font-weight:bold;display:block;margin:18px 0 9px}.title span{float:right}.tags{color:#566f65;font-size:14px}#custom{background:#f3f8f4}article{border-top:1px solid #b6d2c5;padding:22px 20px 0 0}.services{margin:30px 0 14px}.split{display:grid;grid-template-columns:40% 51%;justify-content:space-between}details{border-bottom:1px solid #dce7df;padding:18px 0}summary{cursor:pointer;font-weight:bold;font-size:18px;list-style:none}summary:after{content:"+";float:right}details[open] summary:after{content:"−"}details p{margin-bottom:0}footer{background:#102f29;color:white;padding:54px 0 24px}footer p,.fine{color:#bccfc8}footer .eyebrow,footer a:hover{color:#83e9b9}footer button{background:#98ecc4;color:#12372d}#wx{display:block;margin-bottom:15px}.fine{border-top:1px solid #36544a;padding-top:22px;font-size:13px;margin-top:24px}dialog{width:min(92vw,500px);border:0;padding:30px;border-radius:16px;color:inherit}dialog::backdrop{background:#09231f99}dialog h2{font-size:26px}#close{float:right;padding:4px 12px;font-size:22px;color:#183d31;background:#edf4ef}dialog button{padding:12px 16px}textarea{display:block;width:100%;border:1px solid #a3bbb1;border-radius:8px;font:inherit;padding:10px;height:145px;margin:10px 0 18px}dialog small{display:block;margin-top:12px;color:#007958}
+@media(max-width:960px){nav{display:none}.bar{height:68px;gap:10px}.dark{margin-left:auto}#menu{display:block;background:transparent;color:inherit;padding:6px;font-size:22px}nav.open{display:flex;position:absolute;top:68px;left:0;width:100%;padding:24px;background:white;flex-wrap:wrap;justify-content:center;box-shadow:0 12px 15px #1232}.wide{display:none}.intro{grid-template-columns:50% 50%}.actions>*{padding:13px 16px}.row{flex-wrap:wrap}.title{font-size:18px}}
+@media(max-width:740px){.intro,.split,#gallery,.services{grid-template-columns:1fr}.intro{padding:44px 0 0}#art{width:min(100%,460px);margin:auto}.hero:before{mask-image:linear-gradient(transparent 35%,black)}h1{font-size:clamp(38px,10.8vw,58px)}.brand{font-size:16px;grid-template-columns:34px auto;gap:3px 7px}.brand img{width:34px}.brand span{font-size:9px;letter-spacing:1.8px}.dark{font-size:13px;padding:10px}.pad{padding:42px 0}h2{font-size:28px;margin-bottom:14px}.row{gap:4px}#tabs{gap:0;margin-bottom:12px}#tabs button{font-size:13px;padding:8px 10px}.services{gap:0}.split{gap:22px}.title{font-size:21px}.fine{display:block}.fine a{display:block}.actions{gap:10px}.actions>*{font-size:14px;padding:14px}.copy p{margin-bottom:22px}dialog{padding:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iMTAiIGZpbGw9IiMwMDc5NTkiLz48cGF0aCBkPSJNNiAxMGg3bDE0IDIwaDdNNiAzMGg3bDE0LTIwaDciIHN0cm9rZT0iI2JkZmZkMiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMyIgZmlsbD0id2hpdGUiLz48L3N2Zz4NCg==">
+</head><body>
+<header><div class="wrap bar"><a href="#" class="brand"><img src="mark.svg" alt="">芯动电子科技<span>XD CORE LAB</span></a>
+<nav id="nav"><a href="#home">首页</a><a href="#projects">项目展示</a><a href="#custom">定制开发</a><a href="#training">竞赛培训</a><a href="#about">关于我们</a></nav>
+<button class="dark" data-topic="合作咨询">联系工作室　↗</button><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单">☰</button></div></header>
+<main id="home"><section class="hero"><div class="wrap intro"><div class="copy"><div class="eyebrow"><i></i> SHENZHEN · XD CORE LAB</div>
+<h1>从电路到代码，<br>让创意<em>通电。</em></h1>
+<p>芯动电子科技工作室专注于嵌入式系统与软硬件定制。<br class="wide">从第一块原型板到整机联调，也陪你备战电子设计竞赛。</p>
+<div class="actions"><button data-topic="定制开发">咨询项目定制　↗</button><a class="outline" href="#projects">浏览项目　↓</a></div></div>
+<div id="art"></div></div></section>
+<section class="wrap pad" id="projects"><div class="eyebrow">01 / PROJECTS</div><div class="row"><h2>项目展示</h2><div id="tabs"></div></div><div id="gallery"></div></section>
+<section id="custom"><div class="wrap pad"><div class="eyebrow">02 / DEVELOPMENT</div><h2>项目定制开发</h2>
+<div class="services">
+<article><b>01　/　HARDWARE</b><h3>电路与 PCB 设计</h3><p>从供电、尺寸和接口要求出发，确认器件选型，完成原理图、PCB 布局和样板调试。</p></article>
+<article><b>02　/　FIRMWARE</b><h3>嵌入式程序开发</h3><p>对接传感器、电机和显示屏，编写驱动与控制程序，结合实机排查通信和时序问题。</p></article>
+<article><b>03　/　SOFTWARE</b><h3>上位机与整机联调</h3><p>开发设备控制界面，实现参数设置、数据记录和曲线回放，逐项验证软硬件功能。</p></article></div>
+<div class="row"><p>沟通需求　→　确认报价与周期　→　原型演示　→　验收交付</p><button data-topic="定制开发">整理定制需求　↗</button></div></div></section>
+<section class="wrap pad split" id="training"><div><div class="eyebrow">03 / TRAINING</div><h2>电子设计竞赛培训</h2><p>根据基础和备赛时间安排练习。用公开赛题训练方案设计、调试和表达，参赛作品由队员独立完成。</p><button data-topic="竞赛培训">咨询培训安排　↗</button></div>
+<div><details open><summary>01　基础实验与仪器使用</summary><p>从按键、定时器和串口读写入手，练习用示波器捕捉信号，把程序执行过程和波形对应起来。</p></details><details><summary>02　赛题拆解与模块联调</summary><p>把题目指标拆成模块测试表，分配硬件、控制和测试任务。先单独验证，再处理联调中出现的偏差。</p></details><details><summary>03　模拟测试与答辩复盘</summary><p>限时演示关键功能，记录误差和失败条件，再用实测数据解释方案选择和改进方向。</p></details></div></section>
+</main>
+<footer id="about"><div class="wrap"><div class="row"><div><div class="eyebrow">04 / ABOUT</div><h2>芯动电子科技工作室</h2><p>我们在深圳南山，面向有原型开发需求的个人、团队和备赛学生。<br>有一张草图、一份需求或一道想练习的赛题，都可以来聊聊。</p></div><div><span id="wx"></span><button data-topic="合作咨询">微信联系　↗</button></div></div>
+<div class="row fine">© 2026 深圳市南山区芯动电子科技工作室（个体工商户）<a href="#">返回顶部 ↑</a></div></div></footer>
+<dialog id="box" aria-labelledby="heading"><button id="close" aria-label="关闭">×</button><div id="content"></div></dialog>
+<script>const studio = {
+  wechat: "dw_d668",
+  projects: [
+    {name:"多通道数据采集板",type:"硬件设计",tags:"STM32 · PCB · USB",demo:true,
+    brief:"将多路传感器信号汇集到一块主板，通过 USB 发送到电脑。",
+    detail:"先确定输入电压、采样频率和通道数量，再设计信号调理电路和 PCB。调试时用已知信号逐路校验，比较通道间的偏差。"},
+    {name:"实时波形监测上位机",type:"软件开发",tags:"Python · 串口通信 · 数据可视化",demo:true,
+    brief:"在电脑上查看多路实时波形，标记异常区间并导出数据。",
+    detail:"从串口读取数据包，按通道绘制曲线。遇到异常时可以暂停显示、放大选区，再把时间戳和采样值导出为 CSV，方便复现实验。"},
+    {name:"循迹小车训练平台",type:"竞赛训练",tags:"嵌入式 C · PID · 运动控制",demo:true,
+    brief:"用弯道和直道对比实验，观察控制参数怎样影响小车轨迹。",
+    detail:"从灰度传感器标定开始，记录偏差、轮速与过弯时间。学员每轮只修改一个参数，用跑道测试结果解释速度与稳定性的取舍。"}
+  ]
+}
+</script><script>function board(){
+let svg='',id=0
+const range=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
+const r=(x,y,w,h,c,rad=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+rad+'"/>'
+const dot=(x,y,a,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+a+'" fill="'+c+'"/>'
+const line=(d,c,w=1)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"/>'
+const label=(x,y,t,size=9,c='#c3ebcc')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" font-family="monospace" font-weight="bold">'+t+'</text>'
+function block(x,y,w,h,z,c,base='#10272a',radius=2){
+return range(z,i=>r(x+i*.74,y+i*.94,w,h,base,radius))+r(x,y,w,h,c,radius)
+}
+svg+=range(16,i=>r(10-i*.74,14-i*.94,370,265,i%8===1?'#368373':'#103e39',15))+r(-2,-1,370,265,'url(#pcb)',15)
+for(let i=0;i<19;i++){
+let x=102+i*8
+svg+=line('M'+x+' 38v'+(i%5*4+10)+'l22 22v108l-24 24v24','#54b496',1.5)
+svg+=line('M55 '+(48+i*9)+'h'+(i%6*6+22)+'l23 23h146l19 -19h62','#479f86',1.35)
+svg+=dot(x,48+i%5*4,2,'#9fd3a6')+dot(x,48+i%5*4,1,'#16443c')
+}
+for(let x of [16,349])for(let y of [16,247])svg+=dot(x,y,10,'#efd184')+dot(x,y,7,'#0c3733')+dot(x,y+2,5,'#8ba69b')
+for(let y of [14,233]){
+svg+=r(41,y-6,281,22,'#b8dcc1',2)+block(40,y-9,280,23,7,'#14292d')
+for(let i=0;i<25;i++)for(let j=0;j<2;j++){
+let x=44+i*11.1,b=y-5+j*10
+svg+=r(x,b,7,6,'#060f16')+block(x-4,b-5,4,4,7,'#ffe5a0','#bc8844',.5)
+}}
+svg+=label(42,53,'XD CORE LAB',16)+label(43,66,'REV. 01    /    DEV BOARD',7)
+for(let i=0;i<17;i++)for(let j of [0,1]){
+svg+=r(135+i*5.1,71+j*100,3,14,'#d4dcd6')+r(116+j*100,89+i*5.1,16,3,'#cdd6d2')
+}
+svg+=block(122,76,103,100,8,'url(#chip)','#091518',5)+dot(132,86,3,'#748080')+label(146,127,'XD',26,'#9caba8')+label(147,142,'CORE  M4',10,'#97aaa6')+label(147,152,'ARM   32',8,'#97aaa6')
+for(let [x,y,n] of [[43,76,5],[42,161,6],[255,68,7],[301,91,6],[125,199,5],[278,154,4]]){
+for(let i=0;i<n;i++){let a=x+(i%3)*19,b=y+Math.floor(i/3)*13
+svg+=block(a,b,14,7,3,'#c6d5d2','#153c36')+r(a+3,b,8,7,i%2?'#bc9972':'#283334',1)}
+}
+svg+=block(264,94,38,39,6,'#202e32')+dot(282,113,13,'#435155')+label(274,116,'4R7')
+svg+=block(-12,96,48,55,15,'url(#metal)','#7b9694',5)+r(-13,100,5,46,'#16252c',2)+r(3,106,6,9,'#5e7473',1)+r(3,133,6,9,'#5e7473',1)
+svg+=block(65,114,30,24,5,'#16272c')+label(66,158,'USB-C')
+for(let x of [77,259]){
+svg+=block(x,191,24,20,5,'url(#metal)')+dot(x+11,199,7,'#132221')+label(x,222,x===77?'RST':'BOOT')
+}
+for(let i=0;i<4;i++)svg+=block(299+i*11,46,6,12,3,i?'#9fc2af':'#c0ff58')+label(297+i*11,70,'D'+i,7)
+svg+=label(301,198,'XD / 01',10)+label(301,211,'3V3  GND',8)
+return '<svg viewBox="0 0 620 470" role="img" aria-label="芯动电子开发板示意图"><defs><linearGradient id="pcb" x2="1" y2="1"><stop stop-color="#279779"/><stop offset="1" stop-color="#07514a"/></linearGradient><linearGradient id="chip" x2=".7" y2="1"><stop stop-color="#485359"/><stop offset="1" stop-color="#141e22"/></linearGradient><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#819695"/><stop offset=".35" stop-color="#faffff"/><stop offset="1" stop-color="#a8b8b6"/></linearGradient><filter id="blur" x="-50%" width="200%" y="-50%" height="200%"><feGaussianBlur stdDeviation="15"/></filter></defs><g transform="matrix(.90 -.47 .78 .65 41 222)"><rect x="-20" y="44" width="370" height="265" rx="22" fill="#0a453d" opacity=".25" filter="url(#blur)"/>'+svg+'</g><g font-family="monospace" font-size="12" fill="#24574b">'+line('M300 209L221 65H104M468 227L516 320H596M178 321L128 390H36','#609485')+[[300,209],[468,227],[178,321]].map(([a,b])=>dot(a,b,6,'#ffffff')+dot(a,b,3.5,'#00ad78')).join('')+'<text x="104" y="55">01 / MCU</text><text x="523" y="310">02 / GPIO</text><text x="36" y="380">03 / USB-C</text></g></svg>'
+}
+</script><script>const $=id=>document.getElementById(id)
+$('art').innerHTML=board()
+$('wx').textContent='微信号　'+studio.wechat
+function art(i){
+if(i===0)return board().replace(/id="/g,'id="card-').replaceAll('url(#','url(#card-')
+const grid='<defs><pattern id="g" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#9dcfc8" opacity=".32" fill="none"/></pattern></defs><rect width="400" height="230" fill="url(#g)"/>'
+const trace=(color,y,k)=>'<polyline fill="none" stroke-width="2.3" stroke="'+color+'" points="'+Array.from({length:420},(_,x)=>x+','+(y+Math.sin(x/21)*Math.cos(x/87)*38*k+Math.sin(x/4)*6)).join(' ')+'"/>'
+const robot='<path d="M-20 220Q50 220 122 167T289 95Q414 50 425 -10" stroke="#b5965b" fill="none" stroke-width="6" stroke-dasharray="12 6"/><g transform="translate(203 119) rotate(-24)"><rect x="-75" y="-59" width="158" height="130" fill="#c8994f" rx="32"/><rect x="-80" y="-67" width="160" height="134" fill="#255248" rx="32"/>'+[-80,48].map(y=>'<rect x="-53" y="'+y+'" width="78" height="32" rx="8" fill="#172c30"/>'+Array.from({length:9},(_,j)=>'<rect x="'+(-48+j*8)+'" y="'+y+'" width="3" height="32" fill="#364847"/>').join('')).join('')+'<rect x="-62" y="-32" width="104" height="64" fill="#0c9972" rx="6"/><rect x="-29" y="-19" width="38" height="38" rx="4" fill="#102629" stroke="#ddd" stroke-dasharray="2 3" stroke-width="4"/><path d="M52 0h45" stroke="#243333" stroke-width="20"/><rect x="87" y="-52" width="24" height="104" rx="5" fill="#122e31"/>'+[-40,-20,0,20,40].map(y=>'<circle cx="99" cy="'+y+'" r="6" fill="#edb452"/>').join('')+'</g>'
+return '<svg viewBox="0 0 400 230" aria-hidden="true">'+(i===1?grid+trace('#57f5bb',90,1)+trace('#ffca70',149,-.78)+'<text x="288" y="30" fill="#95d6c6" font-family="monospace">CH1　 CH2</text>':robot)+'</svg>'
+}
+const box=$('box'), panel=$('content')
+function show(html){panel.innerHTML=html;if(!box.open)box.showModal();box.scrollTop=0;$('close').focus()}
+$('close').onclick=()=>box.close()
+box.onclick=e=>{if(e.target===box){const b=box.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)box.close()}}
+function contact(topic){
+show('<div class="eyebrow">WECHAT</div><h2 id="heading">微信联系工作室</h2><div class="row"><strong id="handle"></strong><button id="copyID">复制微信号</button></div><p>在微信中搜索上方微信号添加好友。你可以编辑下面的文字，复制后在微信中发送。</p><label>咨询内容<textarea id="text"></textarea></label><button id="copyMsg">复制咨询内容</button><small role="status" id="result">仅在本页编辑，不会自动发送。</small>')
+$('handle').textContent=studio.wechat
+$('text').value='你好，我想咨询'+topic+'。\n'+(topic.includes('培训')?'比赛方向：\n现有基础与人数：\n希望训练的时间：':'想实现的功能：\n已有资料或设备：\n期望完成时间：\n预算范围：')
+async function copy(value){
+try{await navigator.clipboard.writeText(value);$('result').textContent='已复制，可以粘贴到微信。'}
+catch{$('result').textContent='请手动复制已选中的内容。';if(value===studio.wechat){let range=document.createRange();range.selectNodeContents($('handle'));getSelection().removeAllRanges();getSelection().addRange(range)}else $('text').select()}
+}
+$('copyID').onclick=()=>copy(studio.wechat)
+$('copyMsg').onclick=()=>copy($('text').value)
+}
+document.querySelectorAll('[data-topic]').forEach(el=>el.onclick=()=>contact(el.dataset.topic))
+function filter(type){
+$('gallery').replaceChildren()
+for(const tab of $('tabs').children)tab.setAttribute('aria-pressed',tab.textContent===type)
+studio.projects.forEach((p,i)=>{
+if(type!=='全部'&&p.type!==type)return
+let card=document.createElement('button')
+card.className='card'
+card.innerHTML='<span class="image n'+i%3+'" aria-hidden="true">'+art(i%3)+'<span class="badge">'+(p.demo?'概念方案':'项目案例')+'</span></span><span class="title"></span><span class="tags"></span>'
+card.children[1].textContent=p.name+'　↗'
+card.children[2].textContent=p.tags
+card.onclick=()=>{
+show('<div class="eyebrow"></div><h2 id="heading"></h2><span class="tags"></span><p></p><p></p><button>咨询类似项目　↗</button>')
+;[p.demo?'概念方案 · '+p.type:p.type,p.name,p.tags,p.brief,p.detail].forEach((s,j)=>panel.children[j].textContent=s)
+panel.lastElementChild.onclick=()=>contact(p.type==='竞赛训练'?'竞赛培训（'+p.name+'）':p.name)
+}
+$('gallery').append(card)
+})
+}
+for(const type of new Set(['全部',...studio.projects.map(p=>p.type)])){
+const t=document.createElement('button');t.textContent=type;t.onclick=()=>filter(type);$('tabs').append(t)
+}
+filter('全部')
+function menu(open){$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',open);$('menu').textContent=open?'×':'☰'}
+$('menu').onclick=()=>menu(!$('nav').classList.contains('open'))
+$('nav').onclick=()=>menu(false)
+function highlight(){
+const links=[...$('nav').children]
+const active=window.scrollY+innerHeight>=document.documentElement.scrollHeight-2?links.at(-1):links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<120).at(-1)
+links.forEach(a=>a.classList.toggle('active',a===active))
+}
+addEventListener('scroll',highlight,{passive:true});highlight()
+</script></body></html>
